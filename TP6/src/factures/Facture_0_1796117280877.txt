@@ -1,0 +1,8 @@
+Client : Amel Trabelsi
+
+Article	Quantite	Prix unitaire
+PER01			2			35.0
+
+------------------------------
+		Total:	70.0
+
